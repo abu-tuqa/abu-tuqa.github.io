@@ -1,0 +1,52 @@
+{
+  "identity": {
+    "name": "s3eb / سعيب",
+    "handle": "imma_kitty",
+    "discordUrl": "https://discord.com/users/imma_kitty",
+    "youtubeUrl": "https://youtube.com/@imma_kitty",
+    "avatarSrc": "avatar.png",
+    "status": {
+      "ar": "في حالة Yapping مستمر",
+      "en": "In a constant Yapping state"
+    },
+    "bio": {
+      "ar": "مستخدم إنترنت، مبرمج وتقني مهتم بلينكس، وyapper كبير. أحب العربية ولهجاتها، أتابع يوتيوب يومياً منذ الصغر، وأحب التفاعل مع الناس.",
+      "en": "Internet dweller, programmer & Linux nerd, and a certified yapper. Into Arabic & its dialects, daily YouTube since childhood, and chatting with people."
+    },
+    "meowBubbles": {
+      "ar": ["Meow! 🐾", "مواء تقني ✨", "لا تقاطعني أنا أعمل yap 🎀"],
+      "en": ["Meow! 🐾", "Kernel meow ✨", "Currently yapping, hold on 🎀"]
+    }
+  },
+  "setup": {
+    "distro": "CachyOS",
+    "wm": "Niri",
+    "cliTools": ["yt-dlp", "ffmpeg", "imagemagick"],
+    "songs": [
+      {
+        "title": "strangers",
+        "artist": "proderics, melodybloom",
+        "youtubeId": "_bMtarOplP0"
+      },
+      {
+        "title": "Alive Inside",
+        "artist": "TWD: S1 OST",
+        "youtubeId": "7ePFxuu9lik"
+      }
+    ]
+  },
+  "places": {
+    "love": {
+      "ar": ["ديسكورد", "ريديت", "يوتيوب", "روبلوكس"],
+      "en": ["Discord", "Reddit", "YouTube", "Roblox"]
+    },
+    "hate": {
+      "ar": ["ويندوز", "كروم"],
+      "en": ["Windows", "Chrome"]
+    },
+    "hateNote": {
+      "ar": "صراحةً مدري وش أكره زيادة، لما أكره أماكن أكثر بكتبها 🌸",
+      "en": "Honestly not sure what else I hate yet, once I hate more places I will add them 🌸"
+    }
+  }
+}
